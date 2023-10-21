@@ -2,7 +2,7 @@
 由于EqMap这个程序只是为了做视频用，并未考虑发布成可供别人轻松使用的工具，代码写得非常混乱。若要修改需要你有一定的代码阅读，编写能力。
 
 以下步骤只列出关键部分，仅供参考：
-1. 下载Processing 3.5.4，FFmpeg  
+1. 下载Processing，FFmpeg  
 https://github.com/processing/processing  
 https://github.com/BtbN/FFmpeg-Builds  
 如果你要做其他地方的数据，还需要安装ArcGIS（建议用10.8.1版），用于生成地图。
