@@ -3,7 +3,7 @@
 
 以下步骤只列出关键部分，仅供参考：
 1. 下载Processing，FFmpeg  
-https://github.com/processing/processing  
+https://processing.org  
 https://github.com/BtbN/FFmpeg-Builds  
 如果你要做其他地方的数据，还需要安装ArcGIS（建议用10.8.1版），用于生成地图。
 
